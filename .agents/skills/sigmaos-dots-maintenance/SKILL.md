@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dots-maintenance
-description: Maintain SigmaOS-dots (sigmaos): Maintain SigmaOS-dots implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-dots (sigmaos): Maintain SigmaOS-dots implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-dots Maintenance & Parity Skill
