@@ -1,6 +1,6 @@
 # SigmaOS-dots
 
-SigmaOS -dots component.
+> Forked from SigmaOS/omadots (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
