@@ -1,7 +1,5 @@
 # SigmaOS-dots
 
-> Forked from SigmaOS/omadots (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-dots` is a SigmaOS component repository. It follows the fleet-wide

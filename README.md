@@ -1,7 +1,5 @@
 # SigmaOS dots
 
-> Forked from SigmaOS/omadots (MIT). See `SIGMAOS_FORK.md`.
-
 Shared user dotfiles and shell configs for SigmaOS: starship, tmux, git,
 mise, shared bash/zsh shell config, fish config, zsh templates, and helper
 scripts. This repository consolidates the former `SigmaOS-fish` and
