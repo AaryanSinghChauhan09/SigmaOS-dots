@@ -1,6 +1,6 @@
 # SigmaOS-dots Component Wiki
 
-SigmaOS SigmaOS-dots component
+Shared user dotfiles and shell configs for SigmaOS: starship, tmux, git,
 
 ## Overview
 
