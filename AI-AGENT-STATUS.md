@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-dots
 - **Description:** > Forked from SigmaOS/omadots (MIT). See `SIGMAOS_FORK.md`
-- **Implementation:** Rust crate — 1 source file(s), ~50 LOC
+- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~155 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: fix broken See-Also links to nonexistent repos (2026-12-21)
