@@ -3,7 +3,7 @@ name = "sigmaos-dots"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-dots"
+description = "Shared user dotfiles and shell configs for SigmaOS: starship, tmux, git,"
 [[bin]]
 name = "sigmaos-dots"
 path = "src/main.rs"
