@@ -1,6 +1,6 @@
 [component]
 name = "sigmaos-dots"
-description = "Dots — component for SigmaOS"
+description = "Shared user dotfiles and shell configs for SigmaOS: starship, tmux, git,"
 id = "sigmaos-dots"
 kind = "component"
 license = "GPL-3.0-or-later"
