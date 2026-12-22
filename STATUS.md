@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** dots component for SigmaOS
+- **Description:** Shared user dotfiles and shell configs for SigmaOS: starship, tmux, git,
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `sigmaos-dots` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
