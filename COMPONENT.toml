@@ -1,5 +1,5 @@
 [component]
-name = "sigmaos-dots"
+name = "SigmaOS-dots"
 description = "Shared user dotfiles and shell configs for SigmaOS: starship, tmux, git,"
 id = "sigmaos-dots"
 kind = "component"
